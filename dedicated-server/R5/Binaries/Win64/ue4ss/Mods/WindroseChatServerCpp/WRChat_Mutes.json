@@ -1,0 +1,6 @@
+{
+  "_comment": "Use Windrose AccountId values here, not SteamID and not player name.",
+  "_accountId_format": "32 uppercase hex characters, for example C15B5A2947B18BCAED06C3A316BE21B4",
+  "_where_to_find_it": "Server logs contain lines with Name and AccountId. Example: Name 'Joker Cer'. AccountId 'C15B5A2947B18BCAED06C3A316BE21B4'.",
+  "accounts": []
+}

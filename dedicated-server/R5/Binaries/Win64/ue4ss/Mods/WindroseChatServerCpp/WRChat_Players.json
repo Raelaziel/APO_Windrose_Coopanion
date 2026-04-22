@@ -1,0 +1,6 @@
+{
+  "_comment": "Auto-generated known players list. Use Windrose AccountId values here, not SteamID.",
+  "_accountId_format": "32 uppercase hex characters, for example C15B5A2947B18BCAED06C3A316BE21B4",
+  "_source": "Built from dedicated server logs and live chat sessions.",
+  "players": []
+}
